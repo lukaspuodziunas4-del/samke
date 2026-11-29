@@ -1,5 +1,3 @@
-GITHUB ĮKĖLIMAS IR GALUTINIS PROGRAMOS TESTAVIMAS
-
 1. Eikite į https://github.com/lukaspuodziunas4-del/samke
 2. Jei tai grupės saugykla, prieš keisdami failus susitarkite su kitais grupės nariais.
 3. Paspauskite Add file -> Upload files.
@@ -25,15 +23,6 @@ PIRMAS AI MODELIO PALEIDIMAS:
 - Pirmas paleidimas gali užtrukti; palaukite, kol modelis bus įkeltas.
 - Jei kompiuteris neturi GPU, programa veikia CPU režimu, bet lėčiau.
 - Jei įvyksta klaida, nukopijuokite visą klaidos tekstą.
-
-DEMONSTRACIJA DĖSTYTOJUI:
-1. Parodykite CSV failo įkėlimą.
-2. Išbandykite atsiliepimus apie bent dvi skirtingas temas, pvz., telefoną ir restoraną.
-3. Parodykite teigiamų, neigiamų ir neutralių atsiliepimų skaičius.
-4. Parodykite filtravimą ir CSV / Excel rezultatų atsisiuntimą.
-5. Paaiškinkite, kad Candy Crush Saga yra tik eksperimentinis mokymo rinkinys.
-6. Parodykite train_models.py sugeneruotas Baseline ir Proposed metrikas bei klaidų matricas.
-7. Paaiškinkite vieną nesėkmės pavyzdį: žvaigždučių įvertinimas gali nesutapti su atsiliepimo tekstu.
 
 SVARBU:
 - Demo_reviews.csv yra demonstraciniai pavyzdžiai, o ne oficialus tikslumo testas.
