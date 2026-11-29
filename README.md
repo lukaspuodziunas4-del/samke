@@ -33,7 +33,7 @@ Rekomenduojama Python 3.10 arba naujesnė versija.
    ```
 6. Paleiskite:
    ```powershell
-   streamlit run app.py
+   python -m streamlit run app.py
    ```
 7. Naršyklėje atidarykite terminale rodomą `Local URL`, jei puslapis neatsidaro automatiškai.
 
