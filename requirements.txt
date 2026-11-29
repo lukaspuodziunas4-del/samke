@@ -1,0 +1,12 @@
+streamlit
+pandas
+openpyxl
+xlrd
+odfpy
+python-docx
+pypdf
+python-pptx
+beautifulsoup4
+torch
+transformers<5
+gliclass
