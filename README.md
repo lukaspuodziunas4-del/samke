@@ -56,6 +56,4 @@ python train_models.py
 - `app.py` – interaktyvi programa.
 - `train_models.py` – ankstesnis modelių mokymo ir palyginimo kodas.
 - `requirements.txt` – bibliotekos.
-- `Candy Crush Saga.csv` – pradinis duomenų pavyzdys.
-- `Instrukcija_kaip_uzbaigti.docx` – pradinė instrukcija.
-- `pavyzdys_dvikalbis.csv` – bandomieji lietuviški ir angliški atsiliepimai.
+- `DEMO INSTRUKCIJA.docx` – pradinė instrukcija.
