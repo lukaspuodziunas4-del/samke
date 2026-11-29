@@ -1,0 +1,42 @@
+GITHUB ĮKĖLIMAS IR GALUTINIS PROGRAMOS TESTAVIMAS
+
+1. Eikite į https://github.com/lukaspuodziunas4-del/samke
+2. Jei tai grupės saugykla, prieš keisdami failus susitarkite su kitais grupės nariais.
+3. Paspauskite Add file -> Upload files.
+4. Išskleiskite ZIP archyvą savo kompiuteryje.
+5. Įkelkite projekto failus ir aplankus (app.py, train_models.py, requirements.txt, README.md, data, models, results).
+6. Commit changes.
+
+PALEIDIMAS WINDOWS:
+1. Atidarykite projekto aplanką.
+2. Adreso juostoje įrašykite cmd ir Enter.
+3. Vykdykite:
+   py -m venv .venv
+   .venv\Scripts\activate
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+4. Eksperimentams:
+   python train_models.py
+5. Programai:
+   streamlit run app.py
+
+PIRMAS AI MODELIO PALEIDIMAS:
+- Reikalingas internetas, nes GLiClass modelis atsisiunčiamas iš Hugging Face.
+- Pirmas paleidimas gali užtrukti; palaukite, kol modelis bus įkeltas.
+- Jei kompiuteris neturi GPU, programa veikia CPU režimu, bet lėčiau.
+- Jei įvyksta klaida, nukopijuokite visą klaidos tekstą.
+
+DEMONSTRACIJA DĖSTYTOJUI:
+1. Parodykite CSV failo įkėlimą.
+2. Išbandykite atsiliepimus apie bent dvi skirtingas temas, pvz., telefoną ir restoraną.
+3. Parodykite teigiamų, neigiamų ir neutralių atsiliepimų skaičius.
+4. Parodykite filtravimą ir CSV / Excel rezultatų atsisiuntimą.
+5. Paaiškinkite, kad Candy Crush Saga yra tik eksperimentinis mokymo rinkinys.
+6. Parodykite train_models.py sugeneruotas Baseline ir Proposed metrikas bei klaidų matricas.
+7. Paaiškinkite vieną nesėkmės pavyzdį: žvaigždučių įvertinimas gali nesutapti su atsiliepimo tekstu.
+
+SVARBU:
+- Demo_reviews.csv yra demonstraciniai pavyzdžiai, o ne oficialus tikslumo testas.
+- Eksperimentų metrikos galioja tik Candy Crush Saga duomenų rinkiniui.
+- Prieš viešai įkeliant duomenų CSV į GitHub patikrinkite jo licenciją ir platinimo sąlygas.
+- Ataskaitos tituliniame lape įrašykite temos numerį, o darbo pasidalijimo lentelėje – tikras kiekvieno nario užduotis.
